@@ -184,6 +184,10 @@ h2 {
   font-weight: 600;
 }
 
+.cofirst {
+  font-weight: 600;
+}
+
 .venue {
   color: var(--muted);
 }
