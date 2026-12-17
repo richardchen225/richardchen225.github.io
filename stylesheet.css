@@ -133,6 +133,10 @@ h2 {
   padding: 7px 0;
 }
 
+.news-list a {
+  color: #000;
+}
+
 .news-list time {
   color: var(--muted);
   white-space: nowrap;
@@ -189,6 +193,7 @@ h2 {
 }
 
 .venue {
+  text-wrap: balance;
   color: var(--muted);
 }
 
@@ -196,6 +201,10 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   gap: 0 8px;
+}
+
+.paper-links .pending {
+  color: var(--muted);
 }
 
 .pub-note {
